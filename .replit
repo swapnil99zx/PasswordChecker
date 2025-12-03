@@ -1,6 +1,7 @@
-modules = ["c-clang14"]
+modules = ["c-clang14", "python-3.11"]
 [agent]
 expertMode = true
+integrations = ["github:1.0.0"]
 
 [workflows]
 runButton = "Project"
@@ -24,3 +25,6 @@ outputType = "console"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "gcc src/password_checker.c -o checker -Wall && ./checker"
+
+[nix]
+channel = "stable-25_05"
