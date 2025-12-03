@@ -1,3 +1,26 @@
 modules = ["c-clang14"]
 [agent]
 expertMode = true
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Password Checker"
+
+[[workflows.workflow]]
+name = "Password Checker"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "./password_checker"
+
+[workflows.workflow.metadata]
+outputType = "console"
