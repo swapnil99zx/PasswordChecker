@@ -1,0 +1,29 @@
+# Compiled binaries
+password_checker
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Replit specific
+.replit
+replit.nix
+.upm/
+.cache/
