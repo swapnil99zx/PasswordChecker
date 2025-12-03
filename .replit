@@ -18,9 +18,9 @@ args = "Password Checker"
 name = "Password Checker"
 author = "agent"
 
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "./password_checker"
-
 [workflows.workflow.metadata]
 outputType = "console"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "gcc src/password_checker.c -o checker -Wall && ./checker"

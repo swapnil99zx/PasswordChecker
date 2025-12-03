@@ -1,15 +1,42 @@
-# Password Checker
+# Password Strength Checker
 
 A simple command-line password strength checker written in C.
 
 ## Features
 
-- **Strength Scoring**: Scores passwords from 0-100 based on multiple criteria
-- **Common Password Detection**: Checks against a list of frequently used weak passwords
-- **Character Analysis**: Evaluates presence of lowercase, uppercase, digits, and special characters
-- **Pattern Detection**: Identifies sequential characters (abc, 123) and repeated characters (aaaa)
-- **Detailed Feedback**: Provides specific suggestions for improving password strength
-- **Classification**: Categorizes passwords as WEAK, MEDIUM, or STRONG
+- Checks for length, uppercase, lowercase, digits, special characters
+- Detects common passwords (blacklist)
+- Penalizes long repeated characters and sequential characters
+- Outputs a score (0-100) and classification: WEAK / MEDIUM / STRONG
+
+## Project Structure
+
+```
+password-checker/
+├── src/
+│   └── password_checker.c    # Source code
+├── docs/
+│   └── screenshots/          # Test screenshots
+├── README.md                 # This file
+└── .gitignore
+```
+
+## How to Run (Replit)
+
+1. Open Replit project
+2. Run (green button) or use:
+```bash
+gcc src/password_checker.c -o checker
+./checker
+```
+3. Enter a password when prompted.
+
+## How to Run (Local with GCC)
+
+```bash
+gcc src/password_checker.c -o checker
+./checker
+```
 
 ## Scoring System
 
@@ -30,28 +57,6 @@ A simple command-line password strength checker written in C.
 - **WEAK**: Score < 40
 - **MEDIUM**: Score 40-69
 - **STRONG**: Score >= 70
-
-## Building
-
-```bash
-# Using GCC
-gcc -o password_checker main.c -Wall
-
-# Using Clang
-clang -o password_checker main.c -Wall
-```
-
-## Usage
-
-```bash
-./password_checker
-```
-
-Then enter a password when prompted. The program will display:
-- Overall score (0-100)
-- Classification (WEAK/MEDIUM/STRONG)
-- Detailed breakdown of password characteristics
-- Suggestions for improvement
 
 ## Example Output
 
@@ -75,6 +80,10 @@ Suggestions to improve:
 Your password looks strong. Good job!
 ```
 
-## License
+## Screenshots
 
-This project is open source and available for educational purposes.
+See `docs/screenshots/` for test result screenshots.
+
+## Author
+
+Swapnil Dhara — 590021908

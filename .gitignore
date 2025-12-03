@@ -1,5 +1,6 @@
 # Compiled binaries
 password_checker
+checker
 *.exe
 *.out
 *.o

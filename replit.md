@@ -1,51 +1,52 @@
-# Password Checker Project
+# Password Strength Checker (C)
 
-## Overview
+A simple C program that evaluates password strength and gives suggestions.
 
-A C-based command-line password strength checker that evaluates passwords and provides detailed feedback on their security.
+## Features
+
+- Checks for length, uppercase, lowercase, digits, special characters
+- Detects common passwords (blacklist)
+- Penalizes long repeated characters and sequential characters
+- Outputs a score (0-100) and classification: WEAK / MEDIUM / STRONG
 
 ## Project Structure
 
 ```
 password-checker/
-├── main.c              # Main source code
-├── password_checker    # Compiled binary (after build)
-├── README.md           # Project documentation
-├── .gitignore          # Git ignore file
-└── replit.md           # This file
+├── src/
+│   └── password_checker.c    # Source code
+├── docs/
+│   └── screenshots/          # Test screenshots
+├── README.md                 # Project documentation
+├── .gitignore                # Git ignore file
+└── replit.md                 # This file
+```
+
+## How to Run (Replit)
+
+1. Open Replit project
+2. Run (green button) or use:
+```bash
+gcc src/password_checker.c -o checker
+./checker
+```
+3. Enter a password when prompted.
+
+## How to Run (Local with GCC)
+
+```bash
+gcc src/password_checker.c -o checker
+./checker
 ```
 
 ## Recent Changes
 
 - **December 3, 2025**: Initial project setup
-  - Created main.c with password checking logic
-  - Set up C compiler environment (Clang)
-  - Added .gitignore for C projects
-  - Created README.md documentation
+  - Created src/password_checker.c with password checking logic
+  - Set up C compiler environment
+  - Added docs/screenshots/ for test results
+  - Created README.md with author info
 
-## Build & Run
+## Author
 
-To compile:
-```bash
-clang -o password_checker main.c -Wall
-```
-
-To run:
-```bash
-./password_checker
-```
-
-## Key Features
-
-1. **Common Password Check**: Detects 20 commonly used weak passwords
-2. **Length Scoring**: Awards points based on password length
-3. **Character Variety**: Checks for mix of character types
-4. **Pattern Detection**: Penalizes sequential/repeated characters
-5. **Feedback System**: Provides actionable improvement suggestions
-
-## Technical Notes
-
-- Written in C99 standard
-- Uses only standard library headers (stdio.h, string.h, ctype.h, stdlib.h)
-- No external dependencies required
-- Cross-platform compatible (Linux, macOS, Windows with appropriate compiler)
+Swapnil Dhara — 590021908
